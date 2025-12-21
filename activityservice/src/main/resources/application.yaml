@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: activityservice
+  data:
+    spring:
+        uri: mongodb+srv://suyogmungale5_db_user:<EW3ZlqDeRvoF7JMv>@cluster0.kih2ree.mongodb.net/
+        database: fitness-microservice-activity-tracking
+
+server:
+    port: 8082
+
+
+
+#    suyogmungale5_db_user
+#    EW3ZlqDeRvoF7JMv
+#mongodb+srv://suyogmungale5_db_user:EW3ZlqDeRvoF7JMv@cluster0:kih2ree:mongodb:net/:

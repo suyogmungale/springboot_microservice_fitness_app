@@ -13,7 +13,10 @@ import org.springframework.web.bind.annotation.*;
 public class UserController {
     private UserService userService;
 
-
+    @GetMapping("/{userId}")
+    public ResponseEntity<UserResponse> getUser(@PathVariable String userId) {
+        return ResponseEntity.ok(userService.getUserProfile(userId));
+    }
 
     @PostMapping("/register")
     public ResponseEntity<UserResponse> register(@RequestBody RegisterRequest request) {
